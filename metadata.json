@@ -1,0 +1,8 @@
+{
+  "name": "Remix All In One Downloader",
+  "description": "Bilingual English \u0026 Myanmar media downloader supporting YouTube, TikTok, Facebook, Instagram, and X with quality selection, in-app playback, and download history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
